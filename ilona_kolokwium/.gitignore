@@ -1,3 +1,10 @@
-﻿.vs/
+﻿# VS / .NET ignore
+.vs/
 bin/
 obj/
+*.user
+*.suo
+*.cache
+*.db
+*.db-wal
+*.db-shm
